@@ -1,0 +1,106 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+header {
+    background-color: #123b65;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    background-color: #087e8b;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.welcome {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.welcome h2 {
+    color: #123b65;
+    margin-bottom: 15px;
+}
+
+input {
+    padding: 12px;
+    width: 250px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #087e8b;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#subjects, #about {
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.notes-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.note {
+    background-color: white;
+    padding: 25px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.note h3 {
+    color: #123b65;
+    margin-bottom: 15px;
+}
+
+.note p {
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: #123b65;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .note {
+        width: 100%;
+    }
+}
